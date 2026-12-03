@@ -1,0 +1,199 @@
+[
+  {
+    "id": "demo01",
+    "thread_id": "t01",
+    "sender": "PayPal Service <service@secure-paypa1-support.com>",
+    "subject": "Your account has been limited - action required",
+    "body_text": "Dear customer, we noticed unusual activity. Your account has been suspended until you verify your account. Click https://www.paypal.com/verify to restore access within 24 hours.",
+    "body_html": "<p>Dear customer, verify your account.</p><a href=\"http://185.22.41.9/login\">https://www.paypal.com/verify</a>",
+    "reply_to": "help@paypal-resolution.ru",
+    "headers": {
+      "from": "PayPal Service <service@secure-paypa1-support.com>",
+      "subject": "Your account has been limited - action required",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-1@example.net>",
+      "authentication-results": "mx.google.com; spf=fail smtp.mailfrom=secure-paypa1-support.com; dkim=none; dmarc=fail header.from=secure-paypa1-support.com",
+      "reply-to": "help@paypal-resolution.ru"
+    }
+  },
+  {
+    "id": "demo02",
+    "thread_id": "t02",
+    "sender": "Dev Weekly <hello@devweekly.test>",
+    "subject": "Dev Weekly #212: Python 3.14 tips, Next.js caching, and more",
+    "body_text": "This weekly newsletter edition: the best Python and JavaScript articles of the week. Issue #212.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Dev Weekly <hello@devweekly.test>",
+      "subject": "Dev Weekly #212: Python 3.14 tips, Next.js caching, and more",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-2@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=devweekly.test; dkim=pass header.d=devweekly.test; dmarc=pass header.from=devweekly.test",
+      "list-unsubscribe": "<https://devweekly.test/u/abc123>, <mailto:unsub@devweekly.test?subject=unsubscribe>",
+      "list-unsubscribe-post": "List-Unsubscribe=One-Click"
+    }
+  },
+  {
+    "id": "demo03",
+    "thread_id": "t03",
+    "sender": "Dana Brooks <dana.brooks@knoxsoftware.test>",
+    "subject": "Junior Software Engineer interview - Knox Software",
+    "body_text": "Hi Jeff, thanks for your application to the Junior Software Engineer position (hybrid, Knoxville). Our team would like to set up a 30-minute interview with the recruiter. Are you available Tuesday or Wednesday afternoon next week?",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Dana Brooks <dana.brooks@knoxsoftware.test>",
+      "subject": "Junior Software Engineer interview - Knox Software",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-3@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=knoxsoftware.test; dkim=pass header.d=knoxsoftware.test; dmarc=pass header.from=knoxsoftware.test"
+    }
+  },
+  {
+    "id": "demo04",
+    "thread_id": "t04",
+    "sender": "CloudHost Billing <billing@cloudhost.test>",
+    "subject": "Your receipt for invoice #4821",
+    "body_text": "Payment received. Thanks for your purchase! Invoice #4821, Starter plan, $7.00. This is your receipt.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "CloudHost Billing <billing@cloudhost.test>",
+      "subject": "Your receipt for invoice #4821",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-4@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=cloudhost.test; dkim=pass header.d=cloudhost.test; dmarc=pass header.from=cloudhost.test"
+    }
+  },
+  {
+    "id": "demo05",
+    "thread_id": "t05",
+    "sender": "Prof. Alvarez <alvarez@northfield.test>",
+    "subject": "Assignment 6 posted - due Friday",
+    "body_text": "Hello class, assignment 6 for the course (REST APIs with FastAPI) is posted. See the syllabus for grading. Due Friday 11:59pm.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Prof. Alvarez <alvarez@northfield.test>",
+      "subject": "Assignment 6 posted - due Friday",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-5@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=northfield.test; dkim=pass header.d=northfield.test; dmarc=pass header.from=northfield.test"
+    }
+  },
+  {
+    "id": "demo06",
+    "thread_id": "t06",
+    "sender": "GearHub Deals <deals@gearhub.test>",
+    "subject": "48 hours only: 30% off laptops and tablets",
+    "body_text": "Limited time sale! Save 30% off laptops, tablets and accessories. Use promo code SAVE30 at checkout.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "GearHub Deals <deals@gearhub.test>",
+      "subject": "48 hours only: 30% off laptops and tablets",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-6@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=gearhub.test; dkim=pass header.d=gearhub.test; dmarc=pass header.from=gearhub.test",
+      "list-unsubscribe": "<mailto:unsubscribe@gearhub.test?subject=remove%20me>"
+    }
+  },
+  {
+    "id": "demo07",
+    "thread_id": "t07",
+    "sender": "GitHub <notifications@github.com>",
+    "subject": "[inbox-pilot] CI workflow run failed on main",
+    "body_text": "Notification: the CI workflow run failed for jeffreyjeffwear-hash/inbox-pilot. Build failed at step pytest.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "GitHub <notifications@github.com>",
+      "subject": "[inbox-pilot] CI workflow run failed on main",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-7@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass header.from=github.com"
+    }
+  },
+  {
+    "id": "demo08",
+    "thread_id": "t08",
+    "sender": "Marcus Lee <marcus.lee@gmail.com>",
+    "subject": "Weekend?",
+    "body_text": "Hey man, a few of us are going fishing at Cherokee Lake on Saturday morning. You in? Want me to pick you up around 7?",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Marcus Lee <marcus.lee@gmail.com>",
+      "subject": "Weekend?",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-8@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com"
+    }
+  },
+  {
+    "id": "demo09",
+    "thread_id": "t09",
+    "sender": "HR Department <hr.jobs.offer2026@gmail.com>",
+    "subject": "Remote data entry job - earn $5,000 per week",
+    "body_text": "Congratulations! You have been selected for a remote position. Earn $5,000 weekly. Act now: send your bank details and a $50 gift card for the starter kit.",
+    "body_html": "",
+    "reply_to": "payroll@quick-hire-now.top",
+    "headers": {
+      "from": "HR Department <hr.jobs.offer2026@gmail.com>",
+      "subject": "Remote data entry job - earn $5,000 per week",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-9@example.net>",
+      "authentication-results": "mx.google.com; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com",
+      "reply-to": "payroll@quick-hire-now.top"
+    }
+  },
+  {
+    "id": "demo10",
+    "thread_id": "t10",
+    "sender": "Rewards Center <rewards@prize-center.top>",
+    "subject": "Congratulations! You are our winner",
+    "body_text": "Congratulations, you are today's lucky winner! Claim your prize: a $1000 gift card. Act now, offer expires soon.",
+    "body_html": "<a href=\"https://bit.ly/3xYz\">Claim your prize</a>",
+    "reply_to": "",
+    "headers": {
+      "from": "Rewards Center <rewards@prize-center.top>",
+      "subject": "Congratulations! You are our winner",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-10@example.net>",
+      "authentication-results": "mx.google.com; spf=softfail smtp.mailfrom=prize-center.top; dkim=none; dmarc=none"
+    }
+  },
+  {
+    "id": "demo11",
+    "thread_id": "t11",
+    "sender": "Rewards Center <rewards@prize-center.top>",
+    "subject": "Final reminder: your gift card is waiting",
+    "body_text": "Urgent: your unclaimed prize is about to expire. Claim your gift card now. Winner ID 88213.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Rewards Center <rewards@prize-center.top>",
+      "subject": "Final reminder: your gift card is waiting",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-11@example.net>",
+      "authentication-results": "mx.google.com; spf=softfail smtp.mailfrom=prize-center.top; dkim=none; dmarc=none"
+    }
+  },
+  {
+    "id": "demo12",
+    "thread_id": "t12",
+    "sender": "Rewards Center <rewards@prize-center.top>",
+    "subject": "Last chance winner - claim your reward",
+    "body_text": "Winner notice: claim your reward today. Gift card or cash prize. Act now.",
+    "body_html": "",
+    "reply_to": "",
+    "headers": {
+      "from": "Rewards Center <rewards@prize-center.top>",
+      "subject": "Last chance winner - claim your reward",
+      "to": "Jeff Wear <jeff@inbox-pilot.test>",
+      "message-id": "<demo-12@example.net>",
+      "authentication-results": "mx.google.com; spf=softfail smtp.mailfrom=prize-center.top; dkim=none; dmarc=none"
+    }
+  }
+]

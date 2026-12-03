@@ -1,0 +1,58 @@
+# InboxPilot configuration. Safe to commit: contains no secrets.
+# Secrets come from environment variables / GitHub Actions secrets only.
+
+dry_run: false            # true = classify only; no labels, no issues, no actions
+max_emails_per_run: 20    # keep within free-tier LLM limits
+max_body_chars: 4000      # email text sent to the LLM is truncated to this
+label_prefix: InboxPilot  # labels look like "InboxPilot/Receipts"
+gmail_query: "in:inbox is:unread"
+
+categories:
+  - Personal
+  - Work/Jobs        # Gmail label: InboxPilot/Work-Jobs ("/" would nest)
+  - School
+  - Receipts
+  - Newsletters
+  - Promotions
+  - Notifications
+  - Spam
+
+spam:
+  threshold: 60      # combined score (0-100) at or above this => Spam + propose Trash
+
+actions:             # every action still needs your approval on GitHub
+  propose_replies: true
+  propose_unsubscribe: true
+  propose_delete: true
+
+llm:
+  temperature: 0.2
+  timeout_seconds: 60
+  max_retries: 5             # retries with exponential backoff on 429 / 5xx
+  min_interval_seconds: 4    # throttle between calls (free tiers are per-minute limited)
+  providers:                 # tried in order; a provider with no API key is skipped
+    - name: gemini
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai
+      model: gemini-3.5-flash-lite   # free tier; override with env INBOX_PILOT_MODEL
+      api_key_env: GEMINI_API_KEY
+      extra:
+        reasoning_effort: low
+    - name: custom           # any OpenAI-compatible API (OpenRouter, Groq, Azure Foundry, Ollama...)
+      base_url_env: LLM_BASE_URL
+      model_env: LLM_MODEL
+      api_key_env: LLM_API_KEY
+
+learning:
+  enabled: true
+  data_path: inbox-pilot-data   # folder inside the PRIVATE approvals repo
+  track_days: 14                # watch processed mail this long for your corrections
+  max_tracked: 150
+  max_examples: 5000
+  implicit_feedback: true       # untouched labels after track_days = weak confirmation
+  implicit_weight: 0.25
+  rule_threshold: 3             # e.g. 3 approved trashes from one sender => propose a rule
+  local_weight_max: 0.6         # see README "How it learns" for the blend formula
+  local_weight_k: 50
+  bootstrap_weight: 0.2
+  few_shot_corrections: 5
+  few_shot_replies: 3

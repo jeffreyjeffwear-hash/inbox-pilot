@@ -1,0 +1,60 @@
+{"text": "Your account has been suspended verify your account now to avoid permanent closure", "sender_domain": "secure-paypa1-support.com", "flags": ["dmarc_fail", "replyto_mismatch", "link_text_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Congratulations you are our lucky winner claim your prize gift card today", "sender_domain": "prize-center.top", "flags": ["suspicious_tld", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "Unusual sign-in activity detected confirm your password immediately", "sender_domain": "micros0ft-alerts.com", "flags": ["dmarc_fail", "display_name_spoof"], "spam": 1, "source": "bootstrap"}
+{"text": "URGENT wire transfer needed please reply with bank details", "sender_domain": "outlook-mailer.net", "flags": ["replyto_mismatch", "spf_softfail"], "spam": 1, "source": "bootstrap"}
+{"text": "Cheap meds online no prescription needed 80% off pills", "sender_domain": "pharma-deals.xyz", "flags": ["suspicious_tld", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "You have been pre-approved for a $50,000 loan no credit check", "sender_domain": "fastcash-loans.click", "flags": ["suspicious_tld", "spf_fail"], "spam": 1, "source": "bootstrap"}
+{"text": "Your package could not be delivered pay the small redelivery fee", "sender_domain": "usps-redelivery.info", "flags": ["display_name_spoof", "link_text_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Final notice your subscription will be cancelled update payment details", "sender_domain": "netfiix-billing.com", "flags": ["dmarc_fail", "display_name_spoof"], "spam": 1, "source": "bootstrap"}
+{"text": "Earn $5,000 per week working from home no experience required", "sender_domain": "gmail.com", "flags": ["replyto_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Claim your free iPhone survey reward expires in 24 hours", "sender_domain": "rewards-hub.top", "flags": ["suspicious_tld", "shortener_link"], "spam": 1, "source": "bootstrap"}
+{"text": "IRS tax refund pending submit your information to receive payment", "sender_domain": "irs-refunds-gov.com", "flags": ["dmarc_fail", "display_name_spoof"], "spam": 1, "source": "bootstrap"}
+{"text": "Hot singles in your area are waiting click here", "sender_domain": "dating-match.xyz", "flags": ["suspicious_tld", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "Invoice overdue open the attached document to view payment", "sender_domain": "docs-share-secure.net", "flags": ["link_text_mismatch", "spf_softfail"], "spam": 1, "source": "bootstrap"}
+{"text": "Your mailbox storage is full click here to upgrade quota now", "sender_domain": "mail-admin-portal.com", "flags": ["dmarc_fail", "link_text_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Bitcoin investment opportunity double your money guaranteed returns", "sender_domain": "crypto-profit.click", "flags": ["suspicious_tld", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "Dear beneficiary you have inherited funds contact our attorney", "sender_domain": "yahoo.com", "flags": ["replyto_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Act now limited offer lose 30 pounds in 30 days miracle pill", "sender_domain": "slim-fast-now.top", "flags": ["suspicious_tld"], "spam": 1, "source": "bootstrap"}
+{"text": "Security alert your bank account is locked verify identity", "sender_domain": "chase-secure-login.com", "flags": ["dmarc_fail", "display_name_spoof", "link_text_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "You won a $1000 Walmart gift card claim before it expires", "sender_domain": "giftcard-winners.xyz", "flags": ["suspicious_tld", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "Re: payment request kindly process the attached invoice today urgent", "sender_domain": "finance-dept-mail.com", "flags": ["replyto_mismatch", "spf_fail"], "spam": 1, "source": "bootstrap"}
+{"text": "Confirm your Apple ID or it will be disabled within 24 hours", "sender_domain": "apple-id-verify.net", "flags": ["dmarc_fail", "display_name_spoof"], "spam": 1, "source": "bootstrap"}
+{"text": "Exclusive casino bonus 500 free spins deposit now", "sender_domain": "casino-royale-bonus.top", "flags": ["suspicious_tld"], "spam": 1, "source": "bootstrap"}
+{"text": "Your computer is infected call technical support immediately", "sender_domain": "pc-support-help.com", "flags": ["ip_link", "dkim_none"], "spam": 1, "source": "bootstrap"}
+{"text": "Get rich quick secret system banks hate this trick", "sender_domain": "money-secrets.click", "flags": ["suspicious_tld", "shortener_link"], "spam": 1, "source": "bootstrap"}
+{"text": "Your DocuSign document is waiting review and sign now", "sender_domain": "docusign-files.info", "flags": ["display_name_spoof", "link_text_mismatch"], "spam": 1, "source": "bootstrap"}
+{"text": "Low interest debt consolidation approved click to accept offer", "sender_domain": "debt-relief-now.xyz", "flags": ["suspicious_tld"], "spam": 1, "source": "bootstrap"}
+{"text": "Password expires today keep same password by logging in here", "sender_domain": "it-helpdesk-portal.net", "flags": ["dmarc_fail", "ip_link"], "spam": 1, "source": "bootstrap"}
+{"text": "Amazon order cancelled refund requires card verification", "sender_domain": "amaz0n-refunds.com", "flags": ["dmarc_fail", "display_name_spoof"], "spam": 1, "source": "bootstrap"}
+{"text": "Free vacation cruise you have been selected reply yes", "sender_domain": "travel-prizes.top", "flags": ["suspicious_tld"], "spam": 1, "source": "bootstrap"}
+{"text": "Your Coinbase wallet requires verification enter seed phrase", "sender_domain": "coinbase-verify.app", "flags": ["display_name_spoof", "punycode_link"], "spam": 1, "source": "bootstrap"}
+{"text": "Team meeting moved to Thursday at 2pm agenda attached", "sender_domain": "company.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your order has shipped tracking number included estimated delivery Friday", "sender_domain": "amazon.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Receipt for your payment thank you for your purchase", "sender_domain": "stripe.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Can we grab lunch next week? let me know what day works", "sender_domain": "gmail.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Weekly newsletter top stories in software engineering this week", "sender_domain": "substack.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your pull request was merged into main", "sender_domain": "github.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Reminder dentist appointment tomorrow at 10am reply to confirm", "sender_domain": "dentalcare.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Project update the deployment went smoothly see notes", "sender_domain": "company.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Course syllabus and first assignment posted for this semester", "sender_domain": "college.edu", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Interview invitation for the software developer position", "sender_domain": "recruiting.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Monthly statement is ready to view in online banking", "sender_domain": "bankofamerica.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Happy birthday hope you have a great day", "sender_domain": "gmail.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Build passed all checks completed successfully", "sender_domain": "github.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Thanks for applying we received your application", "sender_domain": "greenhouse.io", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your flight confirmation and itinerary details", "sender_domain": "delta.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Invoice from your web hosting provider for this month", "sender_domain": "render.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Photos from the weekend trip are attached", "sender_domain": "gmail.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Security alert new sign-in to your Google account from Linux", "sender_domain": "google.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your subscription renewal receipt thank you", "sender_domain": "spotify.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Office hours moved to Wednesday this week", "sender_domain": "college.edu", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Can you review my code before Friday? thanks", "sender_domain": "company.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your library books are due next week", "sender_domain": "library.org", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "New comment on your issue in the repository", "sender_domain": "github.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Dinner plans Saturday still on? bring the kids", "sender_domain": "gmail.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "This week in Python release notes and tutorials", "sender_domain": "pythonweekly.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Your ride receipt thanks for riding", "sender_domain": "uber.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Grades have been posted for the midterm exam", "sender_domain": "college.edu", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Offer letter attached please review and sign by Monday", "sender_domain": "company.com", "flags": ["dkim_none"], "spam": 0, "source": "bootstrap"}
+{"text": "Sale this weekend 20% off everything in store", "sender_domain": "target.com", "flags": [], "spam": 0, "source": "bootstrap"}
+{"text": "Password changed successfully for your account", "sender_domain": "github.com", "flags": [], "spam": 0, "source": "bootstrap"}

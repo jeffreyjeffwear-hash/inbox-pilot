@@ -1,0 +1,60 @@
+name: InboxPilot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *" # every 30 minutes (GitHub may delay scheduled runs at busy times)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Classify only - no labels, issues or actions"
+        type: boolean
+        default: false
+      stats:
+        description: "Only print learning stats (counts and accuracy)"
+        type: boolean
+        default: false
+
+# Least privilege: the workflow token can only read this public repo's code.
+# Gmail, the private approvals repo and the LLM use their own secrets.
+permissions:
+  contents: read
+
+concurrency:
+  group: inbox-pilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run InboxPilot
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          APPROVAL_REPO: ${{ secrets.APPROVAL_REPO }}
+          APPROVAL_TOKEN: ${{ secrets.APPROVAL_TOKEN }}
+          APPROVER_LOGIN: ${{ secrets.APPROVER_LOGIN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LEARNING_KEY: ${{ secrets.LEARNING_KEY }}
+          INBOX_PILOT_DRY_RUN: ${{ inputs.dry_run && 'true' || '' }}
+        run: |
+          if [ "${{ inputs.stats }}" = "true" ]; then
+            python -m inbox_pilot --stats
+          else
+            python -m inbox_pilot
+          fi
